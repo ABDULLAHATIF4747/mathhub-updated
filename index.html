@@ -1,0 +1,813 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MathHub - Premium Math Education for Sindh Board</title>
+    <meta name="description" content="MathHub provides high-quality math learning resources, video channels, Adamjee notes, and past papers for 9th, 10th, 11th, and 12th grade Sindh board students.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">
+            <img src="assets/logo.png" alt="MathHub Logo">
+            <span>MathHub</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#" id="openAiTutorBtn" class="ai-tutor-btn">MathHub AI Tutor</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="class9.html">Class 9</a></li>
+            <li><a href="class10.html">Class 10</a></li>
+            <li><a href="class11.html">Class 11</a></li>
+            <li><a href="class12.html">Class 12</a></li>
+            <li><a href="#about">About Us</a></li>
+        </ul>
+        <button class="hamburger" aria-label="Toggle menu">
+            ☰
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slider" id="heroSlider">
+            <div class="slide active" style="background-image: url('assets/banner1.png');"></div>
+            <div class="slide" style="background-image: url('assets/banner2.png');"></div>
+        </div>
+        <div class="hero-content">
+            <div class="search-container">
+                <input type="text" id="globalSearch" placeholder="Search Class, Chapter, or Exercise (e.g. Class 9 Chapter 2)" autocomplete="off">
+                <div id="searchResults" class="search-results"></div>
+            </div>
+            <h1>Master Mathematics with <span>MathHub</span></h1>
+            <p>Your ultimate destination for 9th, 10th, 11th, and 12th-grade Sindh board mathematics. Access curated channels, playlists, comprehensive Adamjee notes, and get instant help from our AI Tutor.</p>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="section" id="courses" style="padding-top: 0;">
+        <h2 class="text-center" style="margin-top: 2rem;">Learning Material</h2>
+        
+        <!-- The Educational Hub -->
+        <div class="channel-group">
+            <div class="channel-header" onclick="toggleChannel(this)">
+                <h3>The Educational Hub</h3>
+                <span class="channel-icon">▼</span>
+            </div>
+            <div class="channel-content">
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="switchTab(this, 'edhub-9')">Class 9</button>
+                    <button class="tab-btn" onclick="switchTab(this, 'edhub-10')">Class 10</button>
+                    <button class="tab-btn" onclick="switchTab(this, 'edhub-11')">Class 11</button>
+                </div>
+                
+                <!-- Class 9 EdHub -->
+                <div class="tab-content active" id="edhub-9">
+                    <div class="chapter-links">
+                        <a href="https://www.youtube.com/watch?v=da7FTNEsfuA&list=PLRJsedOlgUREOA885ti8apBEnj-5wN_i3" target="_blank" class="chapter-link">Chapter 1</a>
+                        <a href="https://www.youtube.com/watch?v=IeusQbo-Pd4&list=PLRJsedOlgURGesLMIeO7NMQHwWo5KFhLm" target="_blank" class="chapter-link">Chapter 2</a>
+                        <a href="https://www.youtube.com/watch?v=bTaWj8vCnVs&list=PLRJsedOlgURHPhPsnVAoxzDvd23nbeg8Q&pp=0gcJCcsEOCosWNin" target="_blank" class="chapter-link">Chapter 3</a>
+                        <a href="https://www.youtube.com/watch?v=fR1cFy8K53g&list=PLRJsedOlgURFC9ryJT14wQFQ2uMrV54oo" target="_blank" class="chapter-link">Chapter 4</a>
+                        <a href="https://www.youtube.com/watch?v=RUPWgYx2mGQ&list=PLRJsedOlgURH7YwQI0liL0Zbq-E1Pqr5E" target="_blank" class="chapter-link">Chapter 5</a>
+                        <a href="https://www.youtube.com/watch?v=L-zXdtHIpeQ&list=PLRJsedOlgURHA6a_qvdvAfZBq6rGLzKex" target="_blank" class="chapter-link">Chapter 6</a>
+                        <a href="https://www.youtube.com/watch?v=Djlirph2_2M&list=PLRJsedOlgURECtLWQ541O8kYFeTlCm0lY" target="_blank" class="chapter-link">Chapter 7</a>
+                        <a href="https://www.youtube.com/watch?v=tnFg7iJOxc4&list=PLRJsedOlgURHVI0A_t-ou35ApnUzSneuE" target="_blank" class="chapter-link">Chapter 8</a>
+                        <a href="https://www.youtube.com/watch?v=P1vCwnxjuEA&list=PLRJsedOlgURG9kaxQRFjoidsorylLKkyw" target="_blank" class="chapter-link">Chapter 9</a>
+                        <a href="https://www.youtube.com/watch?v=dYqEeaNqeNE&list=PLRJsedOlgUREPeqrVwlitlZwJ3VT808EE" target="_blank" class="chapter-link">Chapter 13</a>
+                        <a href="https://www.youtube.com/watch?v=xpEc9xU6mYA&list=PLRJsedOlgURGhR7_6JEhpVWOoxVfXkiI7" target="_blank" class="chapter-link">Chapter 16</a>
+                    </div>
+                </div>
+
+                <!-- Class 10 EdHub -->
+                <div class="tab-content" id="edhub-10">
+                    <div class="chapter-links">
+                        <a href="https://www.youtube.com/watch?v=UJRgGec1nik&list=PLRJsedOlgURHdqaUvlXqy24RhfHrrp5_2" target="_blank" class="chapter-link">Chapter 1</a>
+                        <a href="https://www.youtube.com/watch?v=QKCfqd4-Mb0&list=PLRJsedOlgURHNushTz1_yGbEd8VIPlD_g" target="_blank" class="chapter-link">Chapter 15</a>
+                        <a href="https://www.youtube.com/watch?v=NZX_vxzEWHQ&list=PLRJsedOlgURHWxMlmj636EoihVttTe-ro" target="_blank" class="chapter-link">Chapter 17</a>
+                        <a href="https://www.youtube.com/watch?v=dYO9A-ppoYk&list=PLRJsedOlgURHaOpars3YSvIPdMSJnFU_v" target="_blank" class="chapter-link">Chapter 18</a>
+                        <a href="https://www.youtube.com/watch?v=iI5bTlQkPxE&list=PLRJsedOlgURFznSTl-R2Qnp5mVbsyHQhX" target="_blank" class="chapter-link">Chapter 19</a>
+                        <a href="https://www.youtube.com/watch?v=AGlYepLyHVc&list=PLRJsedOlgURFCXmFh7vtMl7-u7JorJYT0" target="_blank" class="chapter-link">Chapter 20</a>
+                        <a href="https://www.youtube.com/watch?v=WQsSu34ZeeM&list=PLRJsedOlgUREPNQDQZ1dw8LEfXGy4FccY&pp=0gcJCcsEOCosWNin" target="_blank" class="chapter-link">Chapter 21</a>
+                        <a href="https://www.youtube.com/watch?v=aMok-8Y9jTc&list=PLRJsedOlgUREUwddHxL1QR1YUlhBiVBPX" target="_blank" class="chapter-link">Chapter 22</a>
+                        <a href="https://www.youtube.com/watch?v=pGYHBJJaLws&list=PLRJsedOlgURG-2whsz0IRUOfOTWQoqVh-" target="_blank" class="chapter-link">Chapter 23</a>
+                        <a href="https://www.youtube.com/watch?v=qaRMpojRYGs&list=PLRJsedOlgUREuEZ4xG2Rq_TrDWvqUBwyw" target="_blank" class="chapter-link">Chapter 29</a>
+                        <a href="https://www.youtube.com/watch?v=NwTOepgecVM&list=PLRJsedOlgURHh9eo9QF9DdfE6d2npr__5" target="_blank" class="chapter-link">Chapter 30 (Part 1)</a>
+                        <a href="https://www.youtube.com/watch?v=NmSKByS6ZeE&list=PLRJsedOlgURGm4W4Xse9RnhPqn7VD01AC" target="_blank" class="chapter-link">Chapter 30 (Part 2)</a>
+                    </div>
+                </div>
+
+                <!-- Class 11 EdHub -->
+                <div class="tab-content" id="edhub-11">
+                    <div class="chapter-links">
+                        <a href="https://www.youtube.com/watch?v=aa-lx5uIyLY&list=PLRJsedOlgURH1jxDIw0jF4vecRYqLNDJa" target="_blank" class="chapter-link">Chapter 1</a>
+                        <a href="https://www.youtube.com/watch?v=_EZ5g82Z8e4&list=PLRJsedOlgURGMVdrg7MytAElwcapQQnpy" target="_blank" class="chapter-link">Chapter 2</a>
+                        <a href="https://www.youtube.com/watch?v=oJQSj9TZo1w&list=PLRJsedOlgURGulPx0EaxxnoSC_jQbGUO7" target="_blank" class="chapter-link">Chapter 3</a>
+                        <a href="#" class="chapter-link" style="color: var(--text-secondary); pointer-events: none;">Chapter 4 (Uploaded soon)</a>
+                        <a href="#" class="chapter-link" style="color: var(--text-secondary); pointer-events: none;">Chapter 5 (Uploaded soon)</a>
+                        <a href="#" class="chapter-link" style="color: var(--text-secondary); pointer-events: none;">Chapter 6 (Uploaded soon)</a>
+                        <a href="#" class="chapter-link" style="color: var(--text-secondary); pointer-events: none;">Chapter 7 (Uploaded soon)</a>
+                        <a href="#" class="chapter-link" style="color: var(--text-secondary); pointer-events: none;">Chapter 8 (Uploaded soon)</a>
+                        <a href="#" class="chapter-link" style="color: var(--text-secondary); pointer-events: none;">Chapter 9 (Uploaded soon)</a>
+                        <a href="#" class="chapter-link" style="color: var(--text-secondary); pointer-events: none;">Chapter 10 (Uploaded soon)</a>
+                        <a href="#" class="chapter-link" style="color: var(--text-secondary); pointer-events: none;">Chapter 11 (Uploaded soon)</a>
+                        <a href="#" class="chapter-link" style="color: var(--text-secondary); pointer-events: none;">Chapter 12 (Uploaded soon)</a>
+                        <a href="#" class="chapter-link" style="color: var(--text-secondary); pointer-events: none;">Chapter 13 (Uploaded soon)</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ME English Center -->
+        <div class="channel-group">
+            <div class="channel-header" onclick="toggleChannel(this)">
+                <h3>ME English Center</h3>
+                <span class="channel-icon">▼</span>
+            </div>
+            <div class="channel-content">
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="switchTab(this, 'me-9')">Class 9</button>
+                    <button class="tab-btn" onclick="switchTab(this, 'me-10')">Class 10</button>
+                    <button class="tab-btn" onclick="switchTab(this, 'me-11')">Class 11</button>
+                    <button class="tab-btn" onclick="switchTab(this, 'me-12')">Class 12</button>
+                </div>
+                
+                <!-- Class 9 ME English -->
+                <div class="tab-content active" id="me-9">
+                    <div class="chapter-links">
+                        <a href="https://www.youtube.com/watch?v=vnD-KechLP4&list=PLw-N3BrmIFx7YY6USEeEx8g8XGWQvQLXn" target="_blank" class="chapter-link">Chapter 1</a>
+                        <a href="https://www.youtube.com/watch?v=YKwMaK3ifZE&list=PLw-N3BrmIFx4ohw3A9fXeybEL_JYvX7TC" target="_blank" class="chapter-link">Chapter 2</a>
+                        <a href="https://www.youtube.com/watch?v=uBcwZ81XLfs&list=PLw-N3BrmIFx6DCL_pAnReI4Z0qSwXAA7d&pp=0gcJCcsEOCosWNin" target="_blank" class="chapter-link">Chapter 3</a>
+                        <a href="https://www.youtube.com/watch?v=z5HEP9X_qag&list=PLw-N3BrmIFx76POub0bBKvzQGnvk-8YA5" target="_blank" class="chapter-link">Chapter 4</a>
+                        <a href="https://www.youtube.com/watch?v=Bbqj7TRMJmk&list=PLw-N3BrmIFx495fuXMnEcobzhoSL3oHg0" target="_blank" class="chapter-link">Chapter 5</a>
+                        <a href="https://www.youtube.com/watch?v=-QdJYvhlitQ&list=PLw-N3BrmIFx4G-k5jVtDmhAfu91KCdyrC&pp=0gcJCcsEOCosWNin" target="_blank" class="chapter-link">Chapter 6</a>
+                        <a href="https://www.youtube.com/watch?v=wF-OAWhMeL4&list=PLw-N3BrmIFx7jD55Ytzi7EeWpwFUjPiSx" target="_blank" class="chapter-link">Chapter 7</a>
+                        <a href="https://www.youtube.com/watch?v=6fBXSmZfoEM&list=PLw-N3BrmIFx5keyHcKMhmqthGDVLbW2Fk" target="_blank" class="chapter-link">Chapter 8</a>
+                        <a href="https://www.youtube.com/watch?v=XY67UKREKfI&list=PLw-N3BrmIFx4vONaWfCRfTWabkqYbEm-S" target="_blank" class="chapter-link">Chapter 9</a>
+                        <a href="https://www.youtube.com/watch?v=-0Azi7bxCBk&list=PLw-N3BrmIFx5xmIcAk37IsZ_loBnIhMUd" target="_blank" class="chapter-link">Chapter 10</a>
+                        <a href="https://www.youtube.com/watch?v=L3wjna9qArg&list=PLw-N3BrmIFx4vaYgR-u8GF0JftvMTtWj4" target="_blank" class="chapter-link">Chapter 11</a>
+                        <a href="https://www.youtube.com/watch?v=ln5JrL3xZ08&list=PLw-N3BrmIFx71zz7eVnF2b_r-lw5U5BrR" target="_blank" class="chapter-link">Chapter 12</a>
+                        <a href="https://www.youtube.com/watch?v=n3EWkfD2AYA&list=PLw-N3BrmIFx71Ht5Y1Pl8SCp4bzZs07Fs" target="_blank" class="chapter-link">Chapter 13</a>
+                        <a href="https://www.youtube.com/watch?v=00EXG166phA&list=PLw-N3BrmIFx4UDPch5vjgUiDY_X9j5L69" target="_blank" class="chapter-link">Chapter 14</a>
+                        <a href="https://www.youtube.com/watch?v=w2yDMqHd1m0&list=PLw-N3BrmIFx6pwDeotG2K0L_7PoKH6DQt" target="_blank" class="chapter-link">Chapter 15</a>
+                        <a href="https://www.youtube.com/watch?v=w_INRC56hPU&list=PLw-N3BrmIFx5Yd45TZEDr-i5QRIEu232P" target="_blank" class="chapter-link">Chapter 16</a>
+                    </div>
+                </div>
+
+                <!-- Class 10 ME English -->
+                <div class="tab-content" id="me-10">
+                    <div class="chapter-links">
+                        <a href="https://www.youtube.com/watch?v=2uGIrTa-HOs&list=PLw-N3BrmIFx65N3Cy3bqilN6g78pkJfpX" target="_blank" class="chapter-link">Chapter 17</a>
+                        <a href="https://www.youtube.com/watch?v=jztNqNCaOCY&list=PLw-N3BrmIFx6WML_DK3eC4LyX44l5oEQm" target="_blank" class="chapter-link">Chapter 18</a>
+                        <a href="https://www.youtube.com/watch?v=Yp9OMUwuVXc&list=PLw-N3BrmIFx4vSF9Tsp_VpYVVJhivou7o" target="_blank" class="chapter-link">Chapter 19</a>
+                        <a href="https://www.youtube.com/watch?v=E9k4NzWEOsU&list=PLw-N3BrmIFx7F-sWHkx_jt0naDUcD-PZX" target="_blank" class="chapter-link">Chapter 20</a>
+                        <a href="https://www.youtube.com/watch?v=163QeIMvjbo&list=PLw-N3BrmIFx5MAa2Qo5gedRqtsfIEAdln&pp=0gcJCcsEOCosWNin" target="_blank" class="chapter-link">Chapter 21</a>
+                        <a href="https://www.youtube.com/watch?v=Q-0wGwbWUx4&list=PLw-N3BrmIFx4OVTU1gajtI6OegTuuOIng" target="_blank" class="chapter-link">Chapter 22</a>
+                        <a href="https://www.youtube.com/watch?v=8lHYRlGLKvk&list=PLw-N3BrmIFx4aoPbqFHW5UpSizxgF4w0-" target="_blank" class="chapter-link">Chapter 23</a>
+                        <a href="https://www.youtube.com/watch?v=_4RbWuhPbjc&list=PLw-N3BrmIFx7wFdv3BtzI5fCLSZQG5N1C" target="_blank" class="chapter-link">Chapter 24</a>
+                        <a href="https://www.youtube.com/watch?v=7Mf1fFngCWw&list=PLw-N3BrmIFx6_6A6nAxS3zoh09mb-ftPb" target="_blank" class="chapter-link">Chapter 25</a>
+                        <a href="https://www.youtube.com/watch?v=NmA6NlK0Sd8&list=PLw-N3BrmIFx462uzkgZkZ_bfOrGbli8tv" target="_blank" class="chapter-link">Chapter 26</a>
+                        <a href="https://www.youtube.com/watch?v=SztwPLMockA&list=PLw-N3BrmIFx45cdZg8QWQcAIV_UBG2eol" target="_blank" class="chapter-link">Chapter 27</a>
+                        <a href="https://www.youtube.com/watch?v=52SmnYk9Aks&list=PLw-N3BrmIFx5JxKzHmiPWbsa6qNmRx66j" target="_blank" class="chapter-link">Chapter 28</a>
+                        <a href="https://www.youtube.com/watch?v=pdEtkUW-M6Y&list=PLw-N3BrmIFx6S0R9j7NvP8ngCikCVC6Kz" target="_blank" class="chapter-link">Chapter 29</a>
+                        <a href="https://www.youtube.com/watch?v=XtvvFPRZweU&list=PLw-N3BrmIFx7LMu41KiEYl2YRY2luS1mQ" target="_blank" class="chapter-link">Chapter 30</a>
+                    </div>
+                </div>
+
+                <!-- Class 11 ME English -->
+                <div class="tab-content" id="me-11">
+                    <div class="chapter-links">
+                        <a href="https://www.youtube.com/watch?v=h_JWkGqm-uk&list=PLw-N3BrmIFx66vgy_PlKb69O2_Z2gCOYN" target="_blank" class="chapter-link">Chapter 1</a>
+                        <a href="https://www.youtube.com/watch?v=It9JQGdEVyE&list=PLw-N3BrmIFx7wY7Dvg3rNeb2Dp9MF3voM" target="_blank" class="chapter-link">Chapter 2</a>
+                        <a href="https://www.youtube.com/watch?v=0Coy3xLqE34&list=PLw-N3BrmIFx4uUVAuSyPznjdptCRQZI9N" target="_blank" class="chapter-link">Chapter 3</a>
+                        <a href="https://www.youtube.com/watch?v=90EBN_P8Qc4&list=PLw-N3BrmIFx5_53MKGD-y6NrjX83Prb0-" target="_blank" class="chapter-link">Chapter 4</a>
+                        <a href="https://www.youtube.com/watch?v=IgGu9qFngto&list=PLw-N3BrmIFx47kP0c8iTcDR6uM9Gp2rxO" target="_blank" class="chapter-link">Chapter 5</a>
+                        <a href="https://www.youtube.com/watch?v=atjUbBKd4Wc&list=PLw-N3BrmIFx45xawt2VjyQJdgHpopHYvk" target="_blank" class="chapter-link">Chapter 6</a>
+                        <a href="https://www.youtube.com/watch?v=PpxNWeC0cSA&list=PLw-N3BrmIFx4jk-IzaPOP68ZEGshG027v&pp=0gcJCdAEOCosWNin" target="_blank" class="chapter-link">Chapter 7</a>
+                        <a href="https://www.youtube.com/watch?v=FkSMFhXq0Sk&list=PLw- N3BrmIFx73RthooQb0wAHMqBl91CZZ" target="_blank" class="chapter-link">Chapter 8</a>
+                        <a href="https://www.youtube.com/watch?v=GY5DTgTlC9w&list=PLw-N3BrmIFx5yg_2ZnW_azVETvXLOHbOW" target="_blank" class="chapter-link">Chapter 9</a>
+                        <a href="https://www.youtube.com/watch?v=UZB1LLcHkGQ&list=PLw-N3BrmIFx7x-9ha1MgseKpLJc_NS98O&pp=0gcJCdAEOCosWNin" target="_blank" class="chapter-link">Chapter 10</a>
+                        <a href="https://www.youtube.com/watch?v=1PREBCyI1f0&list=PLw-N3BrmIFx7kvXRfJxVccE6beQDTqJsp" target="_blank" class="chapter-link">Chapter 11</a>
+                        <a href="https://www.youtube.com/watch?v=3K5yuZt-dVM&list=PLw-N3BrmIFx5GLDqPWNfHr5YPKnEdOS0n" target="_blank" class="chapter-link">Chapter 12</a>
+                    </div>
+                </div>
+
+                <!-- Class 12 ME English -->
+                <div class="tab-content" id="me-12">
+                    <div class="chapter-links">
+                        <a href="https://www.youtube.com/watch?v=DKZDM5pDCY0&list=PLw-N3BrmIFx4Zb7p7dKUen3nifWwmTqZ0" target="_blank" class="chapter-link">Chapter 2</a>
+                        <a href="https://www.youtube.com/watch?v=i6klARSezCU&list=PLw-N3BrmIFx4bp65TyZ4vljFX7j53Bzte" target="_blank" class="chapter-link">Chapter 3</a>
+                        <a href="https://www.youtube.com/watch?v=5n_muG87DnM&list=PLw-N3BrmIFx6CclJrumaz-eWHMNTEnHt3" target="_blank" class="chapter-link">Chapter 4</a>
+                        <a href="https://www.youtube.com/watch?v=DYsFgdliLzY&list=PLw-N3BrmIFx5lqGagFHYFCYXaxQIiODHw" target="_blank" class="chapter-link">Chapter 5</a>
+                        <a href="https://www.youtube.com/watch?v=roJf5JNB_Uw&list=PLw-N3BrmIFx5PrGQ9NCSIJWqCKsDrkFo8" target="_blank" class="chapter-link">Chapter 6</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Adamjee Notes -->
+        <div class="channel-group">
+            <div class="channel-header" onclick="toggleChannel(this)">
+                <h3>Adamjee Notes</h3>
+                <span class="channel-icon">▼</span>
+            </div>
+            <div class="channel-content">
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="switchTab(this, 'adamjee-9')">Class 9</button>
+                    <button class="tab-btn" onclick="switchTab(this, 'adamjee-10')">Class 10</button>
+                    <button class="tab-btn" onclick="switchTab(this, 'adamjee-11')">Class 11</button>
+                    <button class="tab-btn" onclick="switchTab(this, 'adamjee-12')">Class 12</button>
+                </div>
+                
+                <!-- Class 9 Adamjee -->
+                <div class="tab-content active" id="adamjee-9">
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 1: Real and Complex Numbers</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2021/11/real-and-complex-numbers-exercise-1-1-mathematics-9th.html" target="_blank" class="notes-link">Exercise 1.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/11/real-and-complex-numbers-exercise-1-2-mathematics-9th.html" target="_blank" class="notes-link">Exercise 1.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/11/real-and-complex-numbers-exercise-1-3-mathematics-9th.html" target="_blank" class="notes-link">Exercise 1.3</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/11/real-and-complex-numbers-exercise-1-4-mathematics-9th.html" target="_blank" class="notes-link">Exercise 1.4</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/11/real-and-complex-numbers-exercise-1-5-mathematics-9th.html" target="_blank" class="notes-link">Exercise 1.5</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/11/real-and-complex-numbers-exercise-1-6-mathematics-9th.html" target="_blank" class="notes-link">Exercise 1.6</a>
+                            <a href="https://www.youtube.com/watch?v=2V_HSoJrf9Y&list=PLmo2wm6VKdrBe7PpdATBAMK8EmWGC3Lio&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 2: Logarithms</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2021/11/logarithms-exercise-2-1-mathematics-9th.html" target="_blank" class="notes-link">Exercise 2.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/11/logarithms-exercise-2-2-mathematics-9th.html" target="_blank" class="notes-link">Exercise 2.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/11/logarithms-exercise-2-3-mathematics-9th.html" target="_blank" class="notes-link">Exercise 2.3</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/11/logarithms-exercise-2-4-mathematics-9th.html" target="_blank" class="notes-link">Exercise 2.4</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/11/logarithms-exercise-2-5-mathematics-9th.html" target="_blank" class="notes-link">Exercise 2.5</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/11/logarithms-exercise-2-6-mathematics-9th.html" target="_blank" class="notes-link">Exercise 2.6</a>
+                            <a href="https://www.youtube.com/watch?v=2V_HSoJrf9Y&list=PLmo2wm6VKdrBe7PpdATBAMK8EmWGC3Lio&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 3: Algebraic Expression</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2021/12/algebraic-expression-and-formulas-exercise-3-1-mathematics-9th.html" target="_blank" class="notes-link">Exercise 3.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/12/algebraic-expression-and-formulas-exercise-3-2-mathematics-9th.html" target="_blank" class="notes-link">Exercise 3.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/12/algebraic-expression-and-formulas.html" target="_blank" class="notes-link">Exercise 3.3</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/12/algebraic-expression-and-formulas-exercise-3-4-mathematics-9th.html" target="_blank" class="notes-link">Exercise 3.4</a>
+                            <a href="https://www.youtube.com/watch?v=59_-g3VZGVk&list=PLmo2wm6VKdrAu9U1LhJkIV3_-DOaV4oaw&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 4: Factorization</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2021/12/factorization-exercise-4-1-mathematics-9th.html" target="_blank" class="notes-link">Exercise 4.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/12/factorization-exercise-4-2-mathematics-9th.html" target="_blank" class="notes-link">Exercise 4.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/12/factorization-exercise-4-3-mathematics-9th.html" target="_blank" class="notes-link">Exercise 4.3</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/12/factorization-exercise-4-4-mathematics-9th.html" target="_blank" class="notes-link">Exercise 4.4</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/12/factorization-exercise-4-5-mathematics-9th.html" target="_blank" class="notes-link">Exercise 4.5</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/12/factorization-exercise-4-6-mathematics-9th.html" target="_blank" class="notes-link">Exercise 4.6</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/12/factorization-exercise-4-7-mathematics-9th.html" target="_blank" class="notes-link">Exercise 4.7</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2021/12/factorization-exercise-4-8-mathematics-9th.html" target="_blank" class="notes-link">Exercise 4.8</a>
+                            <a href="https://www.youtube.com/watch?v=fMTK8iIGbr0&list=PLmo2wm6VKdrCNkdgy57A5pcwTgUJ4uKPv&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 5: Algebraic Manipulation</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2022/01/algebraic-manipulation-exercise-5-1-mathematics-9th%09.html" target="_blank" class="notes-link">Exercise 5.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/01/algebraic-manipulation-exercise-5-2-mathematics-9th%09.html" target="_blank" class="notes-link">Exercise 5.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/01/algebraic-manipulation-exercise-53.html" target="_blank" class="notes-link">Exercise 5.3</a>
+                            <a href="https://www.youtube.com/watch?v=a0tk6puAjDM&list=PLmo2wm6VKdrDBR_eFakhqROg9DnLdtyOT&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 6: Linear Equation and Inequalities</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2022/01/linear-equation-and-inequalities-exercise-6-1-mathematics-9th.html" target="_blank" class="notes-link">Exercise 6.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/01/linear-equation-and-inequalities-exercise-6-2-mathematics-9th.html" target="_blank" class="notes-link">Exercise 6.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/01/linear-equation-and-inequalities-exercise-6-3-mathematics-9th.html" target="_blank" class="notes-link">Exercise 6.3</a>
+                            <a href="https://www.youtube.com/watch?v=H5Hddl54BDk&list=PLmo2wm6VKdrCwqeY2F3RlESQhHgvZnSHK&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 7: Linear Graphs and Their Applications</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2022/01/linear-graphs-and-their-applications-exercise-7-1-mathematics-9th.html" target="_blank" class="notes-link">Exercise 7.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/01/linear-graphs-and-their-applications-exercise-7-2-mathematics-9th.html" target="_blank" class="notes-link">Exercise 7.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/02/linear-graphs-and-their-applications-exercise-7-3-mathematics-9th.html" target="_blank" class="notes-link">Exercise 7.3</a>
+                            <a href="https://www.youtube.com/watch?v=manPZTM3I8I&list=PLmo2wm6VKdrCrG3hwE-Lj06jWLRUv0FqP&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 8: Quadratic Equations</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2022/02/quadratic-equations-exercise-8-1-mathematics-9th.html" target="_blank" class="notes-link">Exercise 8.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/02/quadratic-equations-exercise-8-2-mathematics-9th.html" target="_blank" class="notes-link">Exercise 8.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/02/quadratic-equations-exercise-8.html" target="_blank" class="notes-link">Exercise 8.3</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/02/quadratic-equations-exercise-8-4-mathematics-9th.html" target="_blank" class="notes-link">Exercise 8.4</a>
+                            <a href="https://www.youtube.com/watch?v=xHeKNuNF0v0&list=PLmo2wm6VKdrA-Bo5kPQPNX9xI21oe7mah&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 9: Congruent Triangles</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2022/05/congruent-triangles-exercise-9-1-mathematics-9th.html" target="_blank" class="notes-link">Exercise 9.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/05/congruent-triangles-exercise-9-2-mathematics-9th.html" target="_blank" class="notes-link">Exercise 9.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/05/congruent-triangles-exercise-9-3-mathematics-9th.html" target="_blank" class="notes-link">Exercise 9.3</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/05/congruent-triangles-exercise-9-4-mathematics-9th.html" target="_blank" class="notes-link">Exercise 9.4</a>
+                            <a href="https://www.youtube.com/watch?v=mlOSzKJ8R9w&list=PLmo2wm6VKdrAsh59iVvBEmM8l_oTumS84&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 10</h3>
+                        <p style="color: var(--text-secondary); margin-top: 0.5rem;">Uploaded soon</p>
+                    </div>
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 11</h3>
+                        <p style="color: var(--text-secondary); margin-top: 0.5rem;">Uploaded soon</p>
+                    </div>
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 12</h3>
+                        <p style="color: var(--text-secondary); margin-top: 0.5rem;">Uploaded soon</p>
+                    </div>
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 13</h3>
+                        <p style="color: var(--text-secondary); margin-top: 0.5rem;">Uploaded soon</p>
+                    </div>
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 14</h3>
+                        <p style="color: var(--text-secondary); margin-top: 0.5rem;">Uploaded soon</p>
+                    </div>
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 15</h3>
+                        <p style="color: var(--text-secondary); margin-top: 0.5rem;">Uploaded soon</p>
+                    </div>
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 16</h3>
+                        <p style="color: var(--text-secondary); margin-top: 0.5rem;">Uploaded soon</p>
+                    </div>
+                </div>
+
+                <!-- Class 10 Adamjee -->
+                <div class="tab-content" id="adamjee-10">
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 17: Sets and Functions</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/sets-and-functions-exercise-17-1-mathematics-10th.html" target="_blank" class="notes-link">Exercise 17.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/sets-and-functions-exercise-17-2-mathematics-10th.html" target="_blank" class="notes-link">Exercise 17.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/sets-and-functions-exercise-17-3-mathematics-10th.html" target="_blank" class="notes-link">Exercise 17.3</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/sets-and-functions-exercise-17-4-mathematics-10th.html" target="_blank" class="notes-link">Exercise 17.4</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2023/10/sets-and-functions-exercise-17-5-mathematics-10th.html" target="_blank" class="notes-link">Exercise 17.5</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2023/10/sets-and-functions-review-exercise-17-mathematics-10th.html" target="_blank" class="notes-link">Review Exercise 17</a>
+                            <a href="https://www.youtube.com/watch?v=kUUkgAfZgHQ&list=PLmo2wm6VKdrAxthgF5HEwgQHRR0GYUMyQ&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 18: Variations</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/variations-exercise-18-1-mathematics-10th.html" target="_blank" class="notes-link">Exercise 18.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/variations-exercise-18-2-mathematics-10th.html" target="_blank" class="notes-link">Exercise 18.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/variations-exercise-18-3-mathematics-10th.html" target="_blank" class="notes-link">Exercise 18.3</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/variations-exercise-18-4-mathematics-10th.html" target="_blank" class="notes-link">Exercise 18.4</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/variations-exercise-18-5-mathematics-10th.html" target="_blank" class="notes-link">Exercise 18.5</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/mathematics-notes-for-class-10th.html#" target="_blank" class="notes-link">Exercise 18.6</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/mathematics-notes-for-class-10th.html#" target="_blank" class="notes-link">Exercise 18.7</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2023/10/blog-post.html" target="_blank" class="notes-link">Review Exercise 18</a>
+                            <a href="https://www.youtube.com/watch?v=GwRuKcQMq_U&list=PLmo2wm6VKdrBz5P82FHh44V_mPU7ecXio&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 19: Matrices and Determinants</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/matrices-and-determinants-exercise-19-1-mathematics-10th.html" target="_blank" class="notes-link">Exercise 19.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/matrices-and-determinants-exercise-19-2-mathematics-10th.html" target="_blank" class="notes-link">Exercise 19.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2023/10/matrices-and-determinants-review-exercise-19-mathematics-10th.html" target="_blank" class="notes-link">Review Exercise 19</a>
+                            <a href="https://www.youtube.com/watch?v=rGS6WtdeHiA&list=PLmo2wm6VKdrAJnwKpvf3MfmnzI3nQKCt6&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 20: Theory of Quadratic Equations</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2022/12/theory-of-quadratic-equations-exercise-20-1-mathematics-10th.html" target="_blank" class="notes-link">Exercise 20.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/12/theory-of-quadratic-equations-exercise-20-2-mathematics-10th.html" target="_blank" class="notes-link">Exercise 20.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/12/theory-of-quadratic-equations-exercise-20-3-mathematics-10th.html" target="_blank" class="notes-link">Exercise 20.3</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/12/theory-of-quadratic-equations-exercise-20-4-mathematics-10th.html" target="_blank" class="notes-link">Exercise 20.4</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/12/theory-of-quadratic-equations-exercise-20-5-mathematics-10th.html" target="_blank" class="notes-link">Exercise 20.5</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2023/01/theory-of-quadratic-equations-exercise-20-6-mathematics-10th.html" target="_blank" class="notes-link">Exercise 20.6</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2023/01/theory-of-quadratic-equations-exercise-20-7-mathematics-10th.html" target="_blank" class="notes-link">Exercise 20.7</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2024/12/theory-of-quadratic-equations-review-exercise-20-mathematics-10th.html" target="_blank" class="notes-link">Review Exercise 20</a>
+                            <a href="https://www.youtube.com/watch?v=2B93WgreTdQ&list=PLmo2wm6VKdrBeLPzZTqXkPy6jAtZsd_hc&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 21: Partial Fractions</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2023/01/partial-fractions-exercise-21-1-mathematics-10th.html" target="_blank" class="notes-link">Exercise 21.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2023/01/partial-fractions-exercise-21-2-mathematics-10th.html" target="_blank" class="notes-link">Exercise 21.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2023/01/partial-fractions-exercise-21-3-mathematics-10th.html" target="_blank" class="notes-link">Exercise 21.3</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2023/01/partial-fractions-exercise-21-4-mathematics-10th.html" target="_blank" class="notes-link">Exercise 21.4</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2024/12/partial-fractions-review-exercise-21-mathematics-10th.html" target="_blank" class="notes-link">Review Exercise 21</a>
+                            <a href="https://www.youtube.com/watch?v=DYs5UfdpPHQ&list=PLmo2wm6VKdrAsdpv3mXMA7xZWQQa_4aCQ&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 22: Basic Statistics</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2023/03/basic-statistics-exercise-22-1-mathematics-10th.html" target="_blank" class="notes-link">Exercise 22.1</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2023/05/basic-statistics-exercise-22-2-mathematics-10th.html" target="_blank" class="notes-link">Exercise 22.2</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2024/12/basic-statistics-exercise-22-3-mathematics-10th.html" target="_blank" class="notes-link">Exercise 22.3</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/mathematics-notes-for-class-10th.html#" target="_blank" class="notes-link">Exercise 22.4</a>
+                            <a href="https://adamjeecoaching.blogspot.com/2022/11/mathematics-notes-for-class-10th.html#" target="_blank" class="notes-link">Exercise 22.5</a>
+                            <a href="https://www.youtube.com/watch?v=2hGE6BbWVUY&list=PLmo2wm6VKdrBdsQgrOgcwv_MdIN4W6PFP&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1rem;">
+                        <h3 style="margin-bottom: 0;">Chapter 23: Pythagoras Theorem</h3>
+                        <div class="notes-list">
+                            <a href="https://adamjeecoaching.blogspot.com/2023/03/pythagoras-theorem-exercise-23-1-mathematics-10th.html" target="_blank" class="notes-link">Exercise 23.1</a>
+                            <a href="https://www.youtube.com/watch?v=XDb_SLjkx6I&list=PLmo2wm6VKdrACAkGDMu54GjDQuU6QFhm9&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Class 11 Adamjee -->
+                <div class="tab-content" id="adamjee-11">
+                    <div class="chapter-grid">
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 1: Complex Numbers</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/complex-numbers-definitions-and-formulas-mathematics-11th/" target="_blank" class="notes-link">Definitions & Formulas</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2022/12/complex-numbers-exercise-1-1-mathematics-11th.html" target="_blank" class="notes-link">Exercise 1.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2022/12/complex-numbers-exercise-1-2-mathematics-11th.html" target="_blank" class="notes-link">Exercise 1.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2022/12/complex-numbers-exercise-1-3-mathematics-11th.html" target="_blank" class="notes-link">Exercise 1.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/05/complex-numbers-review-exercise-mathematics-11th.html" target="_blank" class="notes-link">Review Exercise</a>
+                                <a href="https://www.youtube.com/watch?v=DPvXLUT_3hs&list=PLmo2wm6VKdrD9eCFaH0atRo3XN55pgbH_&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 2: Matrices and Determinants</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/matrices-and-determinants-definitions-and-formulas-mathematics-11th/" target="_blank" class="notes-link">Definitions & Formulas</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2022/12/matrices-and-determinants-exercise-2-1-mathematics-11th.html" target="_blank" class="notes-link">Exercise 2.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2022/12/matrices-and-determinants-exercise-2-2-mathematics-11th.html" target="_blank" class="notes-link">Exercise 2.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2022/12/matrices-and-determinants-exercise-2-3-mathematics-11th.html" target="_blank" class="notes-link">Exercise 2.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2022/12/matrices-and-determinants-exercise-2-4-mathematics-11th.html" target="_blank" class="notes-link">Exercise 2.4</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2022/12/matrices-and-determinants-exercise-2-5-mathematics-11th.html" target="_blank" class="notes-link">Exercise 2.5</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2022/12/matrices-and-determinants-exercise-2-6-mathematics-11th.html" target="_blank" class="notes-link">Exercise 2.6</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/05/matrices-and-determinants-review-exercise-mathematics-11th.html" target="_blank" class="notes-link">Review Exercise</a>
+                                <a href="https://www.youtube.com/watch?v=sQYZHGe4AJg&list=PLmo2wm6VKdrAC1xRntogz45YYHtl7vG0E&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 3: Vectors</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/vectors-definitions-and-formulas-mathematics-11th/" target="_blank" class="notes-link">Definitions & Formulas</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2022/12/vectors-exercise-3-1-mathematics-11th.html" target="_blank" class="notes-link">Exercise 3.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2022/12/vectors-exercise-3-2-mathematics-11th.html" target="_blank" class="notes-link">Exercise 3.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/01/vectors-exercise-3-3-mathematics-11th.html" target="_blank" class="notes-link">Exercise 3.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/01/vectors-exercise-3-4-mathematics-11th.html" target="_blank" class="notes-link">Exercise 3.4</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/01/vectors-exercise-3-5-mathematics-11th.html" target="_blank" class="notes-link">Exercise 3.5</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/01/vectors-exercise-3-6-mathematics-11th.html" target="_blank" class="notes-link">Exercise 3.6</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/05/vectors-review-exercise-mathematics-11th.html" target="_blank" class="notes-link">Review Exercise</a>
+                                <a href="https://www.youtube.com/watch?v=3X9c1POLrxo&list=PLmo2wm6VKdrDs_ij0GuN9rUJ2GLJ1JRTb&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 4: Sequences and Series</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/sequences-and-series-definitions-and-formulas-mathematics-11th/" target="_blank" class="notes-link">Definitions & Formulas</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/01/sequences-and-series-exercise-4-1-mathematics-11th.html" target="_blank" class="notes-link">Exercise 4.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/01/sequences-and-series-exercise-4-2-mathematics-11th.html" target="_blank" class="notes-link">Exercise 4.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/01/sequences-and-series-exercise-4-3-mathematics-11th.html" target="_blank" class="notes-link">Exercise 4.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/01/sequences-and-series-exercise-4-4-mathematics-11th.html" target="_blank" class="notes-link">Exercise 4.4</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/04/sequences-and-series-exercise-4-5-mathematics-11th.html" target="_blank" class="notes-link">Exercise 4.5</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/04/sequences-and-series-exercise-4-6-mathematics-11th.html" target="_blank" class="notes-link">Exercise 4.6</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/04/sequences-and-series-exercise-4-7-mathematics-11th.html" target="_blank" class="notes-link">Exercise 4.7</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/04/sequences-and-series-exercise-4-8-mathematics-11th.html" target="_blank" class="notes-link">Exercise 4.8</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/04/sequences-and-series-exercise-4-9-mathematics-11th.html" target="_blank" class="notes-link">Exercise 4.9</a>
+                                <a href="https://www.youtube.com/watch?v=-sbPXFcIsuM&list=PLmo2wm6VKdrDCCH00yOuqrRSQsjZIL1hJ&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 5: Miscellaneous Series</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/miscellaneous-series-definitions-and-formulas-mathematics-11th/" target="_blank" class="notes-link">Definitions & Formulas</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/04/miscellaneous-series-exercise-5-1-mathematics-11th.html" target="_blank" class="notes-link">Exercise 5.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/04/miscellaneous-series-exercise-5-2-mathematics-11th.html" target="_blank" class="notes-link">Exercise 5.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/miscellaneous-series-exercise-5-3-mathematics-11th.html" target="_blank" class="notes-link">Exercise 5.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/miscellaneous-series-exercise-5-4-mathematics-11th.html" target="_blank" class="notes-link">Exercise 5.4</a>
+                                <a href="https://www.youtube.com/watch?v=XG9uoNP95gg&list=PLmo2wm6VKdrCb8uZGxJwAzXxCnBdM2lzN&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 6: Permutation, Combination and Probability</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/permutation-combination-and-probability-definitions-and-formulas-mathematics-11th/" target="_blank" class="notes-link">Definitions & Formulas</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/04/permutation-combination-and-probability-exercise-6-1-mathematics-11th.html" target="_blank" class="notes-link">Exercise 6.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/04/permutation-combination-and-probability-exercise-6-2-mathematics-11th.html" target="_blank" class="notes-link">Exercise 6.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/04/permutation-combination-and-probability-exercise-6-3-mathematics-11th.html" target="_blank" class="notes-link">Exercise 6.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/permutation-combination-and-probability-exercise-6-4-mathematics-11th.html" target="_blank" class="notes-link">Exercise 6.4</a>
+                                <a href="https://www.youtube.com/watch?v=PN7RaLz11zk&list=PLmo2wm6VKdrDjAbDYZshGrTkkmmLIaje2&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 7: Mathematical Induction and Binomial Theorem</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/mathematical-induction-and-binomial-theorem-definitions-and-formulas-mathematics-11th/" target="_blank" class="notes-link">Definitions & Formulas</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/04/mathematical-induction-and-binomial-theorem-exercise-7-1-mathematics-11th.html" target="_blank" class="notes-link">Exercise 7.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/mathematical-induction-and-binomial-theorem-exercise-7-2-mathematics-11th.html" target="_blank" class="notes-link">Exercise 7.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/mathematical-induction-and-binomial-theorem-exercise-7-3-mathematics-11th.html" target="_blank" class="notes-link">Exercise 7.3</a>
+                                <a href="https://www.youtube.com/watch?v=-h6tcpFhkys&list=PLmo2wm6VKdrDrc7WBcXFGSWJjt6GcBVmd&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 8: Functions and Graphs</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/functions-and-graphs-definitions-and-formulas-mathematics-11th/" target="_blank" class="notes-link">Definitions & Formulas</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/functions-and-graphs-exercise-8-1-mathematics-11th.html" target="_blank" class="notes-link">Exercise 8.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/functions-and-graphs-exercise-8-2-mathematics-11th.html" target="_blank" class="notes-link">Exercise 8.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/functions-and-graphs-exercise-8-3-mathematics-11th.html" target="_blank" class="notes-link">Exercise 8.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/functions-and-graphs-exercise-8-4-mathematics-11th.html" target="_blank" class="notes-link">Exercise 8.4</a>
+                                <a href="https://www.youtube.com/watch?v=17JIZPUHmd0&list=PLmo2wm6VKdrCtRyHyUXO6WmsdczMBjzep&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 9: Linear Programming</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/linear-programming-definitions-and-formulas-mathematics-11th/" target="_blank" class="notes-link">Definitions & Formulas</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/linear-programming-exercise-9-1-mathematics-11th.html" target="_blank" class="notes-link">Exercise 9.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/linear-programming-exercise-9-2-mathematics-11th.html" target="_blank" class="notes-link">Exercise 9.2</a>
+                                <a href="https://studyforhome.com/linear-programming-exercise-9-3-mathematics-11th/" target="_blank" class="notes-link">Exercise 9.3</a>
+                                <a href="https://www.youtube.com/watch?v=FL6C8mVveOY&list=PLmo2wm6VKdrAudRN3TP9UMaJgTo-YYTNe&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 10: Trigonometric Identities</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/trigonometric-identities-of-sum-and-difference-of-angles-definitions-and-formulas-mathematics-11th/" target="_blank" class="notes-link">Definitions & Formulas</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/02/trigonometric-identities-of-sum-and-difference-of-angles-exercise-10-1-mathematics-11th.html" target="_blank" class="notes-link">Exercise 10.1</a>
+                                <a href="https://studyforhome.com/trigonometric-identities-of-sum-and-difference-of-angles-exercise-10-2-mathematics-11th/" target="_blank" class="notes-link">Exercise 10.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/02/trigonometric-identities-of-sum-and-difference-of-angles-exercise-10-3-mathematics-11th.html" target="_blank" class="notes-link">Exercise 10.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/02/trigonometric-identities-of-sum-and-difference-of-angles-exercise-10-4-mathematics-11th.html" target="_blank" class="notes-link">Exercise 10.4</a>
+                                <a href="https://www.youtube.com/watch?v=xBg7PuR3FlU&list=PLmo2wm6VKdrAziQuLyPATIwTHxLDmUGWz&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 11: Application of Trigonometry</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/application-of-trigonometry-definitions-and-formulas-mathematics-11th/" target="_blank" class="notes-link">Definitions & Formulas</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/02/application-of-trigonometry-exercise-11-1-mathematics-11th.html" target="_blank" class="notes-link">Exercise 11.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/02/application-of-trigonometry-exercise-11-2-mathematics-11th.html" target="_blank" class="notes-link">Exercise 11.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/04/application-of-trigonometry-exercise-11-3-mathematics-11th.html" target="_blank" class="notes-link">Exercise 11.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/04/application-of-trigonometry-exercise-11-4-mathematics-11th.html" target="_blank" class="notes-link">Exercise 11.4</a>
+                                <a href="https://www.youtube.com/watch?v=a2mFjiD3d24&list=PLmo2wm6VKdrA_cwpvOgtIckpWWbToepFg&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 12: Graphs of Trigonometric Functions</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/graphs-of-trigonometric-functions-definitions-and-formulas-mathematics-11th/" target="_blank" class="notes-link">Definitions & Formulas</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/graphs-of-trigonometric-and-inverse-trigonometric-functions-exercise-12-1-mathematics-11th.html" target="_blank" class="notes-link">Exercise 12.1</a>
+                                <a href="https://studyforhome.com/graphs-of-trigonometric-functions-exercise-12-2-mathematics-11th/" target="_blank" class="notes-link">Exercise 12.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/graphs-of-trigonometric-and-inverse-trigonometric-functions-exercise-12-3-mathematics-11th.html" target="_blank" class="notes-link">Exercise 12.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/graphs-of-trigonometric-and-inverse-trigonometric-functions-exercise-12-4-mathematics-11th.html" target="_blank" class="notes-link">Exercise 12.4</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/07/graphs-of-trigonometric-and-inverse-trigonometric-functions-exercise-12-5-mathematics-11th.html" target="_blank" class="notes-link">Exercise 12.5</a>
+                                <a href="https://www.youtube.com/watch?v=FHCfWpOUe6s&list=PLmo2wm6VKdrCIUSD6PLZqkRmY52VEF4LK&pp=gAQB" target="_blank" class="notes-link" style="background: rgba(229, 46, 113, 0.1); border-color: #e52e71; color: #ff8a00;">Solution Video</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 12 Adamjee -->
+                <div class="tab-content" id="adamjee-12">
+                    <div class="chapter-grid">
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 1: Introduction to Symbolic Package</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/introduction-to-symbolic-package-maple-exercise-1-1-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 1.1</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 2: Functions and Limits</h3>
+                            <div class="notes-list">
+                                <a href="https://adamjeecoaching.blogspot.com/2023/10/functions-and-limits-exercise-2-1-mathematics-12th.html" target="_blank" class="notes-link">Exercise 2.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/12/functions-and-limits-exercise-2-2-mathematics-12th.html" target="_blank" class="notes-link">Exercise 2.2</a>
+                                <a href="https://studyforhome.com/functions-and-limits-exercise-2-3-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 2.3</a>
+                                <a href="https://studyforhome.com/functions-and-limits-exercise-2-4-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 2.4</a>
+                                <a href="https://studyforhome.com/functions-and-limits-review-exercise-2-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Review Exercise</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 3: Differentiation</h3>
+                            <div class="notes-list">
+                                <a href="https://adamjeecoaching.blogspot.com/2023/11/differentiation-exercise-3-1-mathematics-12th.html" target="_blank" class="notes-link">Exercise 3.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/11/differentiation-exercise-3-2-mathematics-12th.html" target="_blank" class="notes-link">Exercise 3.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/11/differentiation-exercise-3-3-mathematics-12th.html" target="_blank" class="notes-link">Exercise 3.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/12/differentiation-exercise-3-4-mathematics-12th.html" target="_blank" class="notes-link">Exercise 3.4</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/03/differentiation-exercise-3-5-mathematics-12th.html" target="_blank" class="notes-link">Exercise 3.5</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/03/differentiation-exercise-3-6-mathematics-12th.html" target="_blank" class="notes-link">Exercise 3.6</a>
+                                <a href="https://studyforhome.com/differentiation-review-exercise-3-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Review Exercise</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 4: Higher Order Derivatives</h3>
+                            <div class="notes-list">
+                                <a href="https://adamjeecoaching.blogspot.com/2024/12/higher-order-derivatives-and-applications-exercise-4-1-mathematics-12th.html" target="_blank" class="notes-link">Exercise 4.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/12/higher-order-derivatives-and-applications-exercise-4-2-mathematics-12th.html" target="_blank" class="notes-link">Exercise 4.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/12/higher-order-derivatives-and-applications-exercise-4-3-mathematics-12th.html" target="_blank" class="notes-link">Exercise 4.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/12/higher-order-derivatives-and-applications-exercise-4-4-mathematics-12th.html" target="_blank" class="notes-link">Exercise 4.4</a>
+                                <a href="https://studyforhome.com/higher-order-derivatives-and-applications-review-exercise-4-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Review Exercise</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 5: Differentiation of Vector Functions</h3>
+                            <div class="notes-list">
+                                <a href="https://adamjeecoaching.blogspot.com/2024/12/differentiation-of-vector-functions-exercise-5-1-mathematics-12th.html" target="_blank" class="notes-link">Exercise 5.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/12/differentiation-of-vector-functions-exercise-5-2-mathematics-12th.html" target="_blank" class="notes-link">Exercise 5.2</a>
+                                <a href="https://studyforhome.com/differentiation-of-vector-functions-review-exercise-5-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Review Exercise</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 6: Integration</h3>
+                            <div class="notes-list">
+                                <a href="https://adamjeecoaching.blogspot.com/2024/03/integration-exercise-6-1-mathematics-12th.html" target="_blank" class="notes-link">Exercise 6.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/03/integration-exercise-6-2-mathematics-12th.html" target="_blank" class="notes-link">Exercise 6.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/03/integration-exercise-6-3-mathematics-12th.html" target="_blank" class="notes-link">Exercise 6.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/03/integration-exercise-6-4-mathematics-12th.html" target="_blank" class="notes-link">Exercise 6.4</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/03/integration-exercise-6-5-mathematics-12th.html" target="_blank" class="notes-link">Exercise 6.5</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/03/integration-exercise-6-5-mathematics-12th.html" target="_blank" class="notes-link">Exercise 6.6</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/12/integration-exercise-6-7-mathematics-12th.html" target="_blank" class="notes-link">Exercise 6.7</a>
+                                <a href="https://studyforhome.com/integration-review-exercise-6-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Review Exercise</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 7: Plane Analytic Geometry</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/plane-analytic-geometry-straight-line-exercise-7-1-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 7.1</a>
+                                <a href="https://studyforhome.com/plane-analytic-geometry-straight-line-exercise-7-2-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 7.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/11/plane-analytic-geometry-straight-line-exercise-7-3-mathematics-12th.html" target="_blank" class="notes-link">Exercise 7.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/03/plane-analytic-geometry-straight-line-exercise-7-4-mathematics-12th.html" target="_blank" class="notes-link">Exercise 7.4</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/03/plane-analytic-geometry-straight-line-exercise-7-5-mathematics-12th.html" target="_blank" class="notes-link">Exercise 7.5</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/03/plane-analytic-geometry-straight-line-exercise-7-6-mathematics-12th.html" target="_blank" class="notes-link">Exercise 7.6</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/03/plane-analytic-geometry-straight-line-exercise-7-7-mathematics-12th.html" target="_blank" class="notes-link">Exercise 7.7</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2024/03/plane-analytic-geometry-straight-line-exercise-7-8-mathematics-12th.html" target="_blank" class="notes-link">Exercise 7.8</a>
+                                <a href="https://studyforhome.com/plane-analytic-geometry-straight-line-review-exercise-7-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Review Exercise</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 8: Circle</h3>
+                            <div class="notes-list">
+                                <a href="https://adamjeecoaching.blogspot.com/2025/01/circle-exercise-8-1-mathematics-class-12th.html" target="_blank" class="notes-link">Exercise 8.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2025/01/circle-exercise-8-2-mathematics-class-12th.html" target="_blank" class="notes-link">Exercise 8.2</a>
+                                <a href="https://studyforhome.com/circle-exercise-8-3-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 8.3</a>
+                                <a href="https://studyforhome.com/circle-exercise-8-4-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 8.4</a>
+                                <a href="https://studyforhome.com/circle-review-exercise-8-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Review Exercise</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 9: Parabola, Ellipse and Hyperbola</h3>
+                            <div class="notes-list">
+                                <a href="https://adamjeecoaching.blogspot.com/2025/01/parabola-ellipse-and-hyperbola-exercise-9-1-mathematics-class-12th.html" target="_blank" class="notes-link">Exercise 9.1</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2025/01/parabola-ellipse-and-hyperbola-exercise-9-2-mathematics-class-12th.html" target="_blank" class="notes-link">Exercise 9.2</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2025/01/parabola-ellipse-and-hyperbola-exercise-9-3-mathematics-class-12th.html" target="_blank" class="notes-link">Exercise 9.3</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2025/01/parabola-ellipse-and-hyperbola-exercise-9-4-mathematics-class-12th.html" target="_blank" class="notes-link">Exercise 9.4</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2025/01/parabola-ellipse-and-hyperbola-exercise-9-5-mathematics-class-12th.html" target="_blank" class="notes-link">Exercise 9.5</a>
+                                <a href="https://adamjeecoaching.blogspot.com/2023/09/mathematics-noes-for-class-12th-new-book-2023-24.html#" target="_blank" class="notes-link">Exercise 9.6</a>
+                                <a href="https://studyforhome.com/parabola-ellipse-and-hyperbola-review-exercise-9-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Review Exercise</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 10: Differential Equations</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/differential-equations-exercise-10-1-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 10.1</a>
+                                <a href="https://studyforhome.com/differential-equations-exercise-10-2-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 10.2</a>
+                                <a href="https://studyforhome.com/differential-equations-exercise-10-3-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 10.3</a>
+                                <a href="https://studyforhome.com/differential-equations-review-exercise-10-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Review Exercise</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 11: Partial Differentiation</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/partial-differentiation-exercise-11-1-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 11.1</a>
+                                <a href="https://studyforhome.com/partial-differentiation-review-exercise-11-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Review Exercise</a>
+                            </div>
+                        </div>
+
+                        <div class="card" style="margin-bottom: 1rem;">
+                            <h3 style="margin-bottom: 0;">Chapter 12: Introduction to Numerical Methods</h3>
+                            <div class="notes-list">
+                                <a href="https://studyforhome.com/introduction-to-numerical-methods-exercise-12-1-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 12.1</a>
+                                <a href="https://studyforhome.com/introduction-to-numerical-methods-exercise-12-2-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 12.2</a>
+                                <a href="https://studyforhome.com/introduction-to-numerical-methods-exercise-12-3-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 12.3</a>
+                                <a href="https://studyforhome.com/introduction-to-numerical-methods-exercise-12-4-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Exercise 12.4</a>
+                                <a href="https://studyforhome.com/introduction-to-numerical-methods-review-exercise-12-mathematics-12th-sindh-board/" target="_blank" class="notes-link">Review Exercise</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+    </section>
+
+    <!-- Quick Features Section -->
+    <section class="section" id="about">
+        <h2 class="text-center">Why Choose MathHub?</h2>
+        
+        <div style="display: flex; gap: 2rem; justify-content: center; margin-bottom: 3rem; flex-wrap: wrap; margin-top: 2rem; align-items: center;">
+            <img src="assets/new_image1.png" alt="Mobile View" style="max-height: 250px; max-width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); object-fit: cover;">
+            <img src="assets/new_image2.png" alt="Laptop View" style="max-height: 250px; max-width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); object-fit: cover;">
+            <img src="assets/new_image3.png" alt="Desktop View" style="max-height: 250px; max-width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); object-fit: cover;">
+        </div>
+
+        <div class="card-grid">
+            <div class="card">
+                <h3>Curated Channels</h3>
+                <p>We've hand-picked the best YouTube channels and educational websites specifically for Sindh board curriculum.</p>
+            </div>
+            <div class="card">
+                <h3>Direct Playlists</h3>
+                <p>No more searching. Jump straight into structured playlists organized by chapters and topics.</p>
+            </div>
+            <div class="card">
+                <h3>MathHub AI Tutor</h3>
+                <p>Get instant answers to your math problems! Our intelligent AI tutor is ready to help you anytime, anywhere.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <a href="index.html" class="nav-brand mb-2" style="display:inline-flex;">
+                    <img src="assets/logo.png" alt="MathHub Logo" style="height:30px;">
+                    <span style="font-size:1.2rem;">MathHub</span>
+                </a>
+                <p style="color:var(--text-secondary);font-size:0.9rem;">Empowering Sindh board students with premium math education resources.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="class9.html">Class 9 Mathematics</a></li>
+                    <li><a href="class10.html">Class 10 Mathematics</a></li>
+                    <li><a href="class11.html">Class 11 Mathematics</a></li>
+                    <li><a href="class12.html">Class 12 Mathematics</a></li>
+                    <li><a href="#about">About MathHub</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Adamjee Notes Guide</a></li>
+                    <li><a href="#">Board Paper Patterns</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 MathHub. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
